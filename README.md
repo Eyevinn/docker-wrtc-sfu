@@ -5,7 +5,7 @@ that can be used as SFU in a WebRTC based broadcast streaming solution.
 
 ## Deploy on Open Source Cloud
 
-Deploy this SFU with one click on [Open Source Cloud](https://www.osaas.io).
+Deploy this SFU with one click on [Open Source Cloud](https://www.liivo.ai/).
 
 ## Docker Compose
 
